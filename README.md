@@ -54,10 +54,9 @@ To get started with this project locally, follow the steps below.
 
 ### 1. Clone the Repository
 
-```bash
-git clone https://github.com/567mayank/Nest-Finder.git
-cd Nest-Finder
-```
+git clone https://github.com/eaglemk21/RealEstateHub.git
+cd RealEstateHub
+
 
 
 ### 2. Install Dependencies
